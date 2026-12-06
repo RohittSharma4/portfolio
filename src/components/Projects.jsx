@@ -1,21 +1,16 @@
 import React from 'react';
-import { TbExternalLink } from "react-icons/tb";
 import { motion } from 'framer-motion';
 
 const projects = [
   {
     id: 1,
-    title: "Crypto Screener Application",
-    description: "A powerful tool for tracking and analyzing cryptocurrency trends in real-time.",
+    title: "Project to be added soon",
     image: "/assets/project1.png",
-    link: "#"
   },
   {
     id: 2,
-    title: "Stock Market Dashboard",
-    description: "An interactive dashboard to monitor stock prices and market trends efficiently.",
+    title: "Project to be added soon",
     image: "/assets/project1.png",
-    link: "#"
   }
 ];
 
@@ -50,12 +45,6 @@ export default function Projects() {
               </h2>
               <p className="font-bold text-white text-xl lg:text-3xl">{project.title}</p>
 
-              <p className="font-light text-sm/6 lg:text-base text-[#71717A]">
-                {project.description}
-              </p>
-              <a href={project.link} className="text-white mt-3 block" target="_blank" rel="noopener noreferrer">
-                <TbExternalLink size={23} />
-              </a>
             </div>
           </motion.div>
         ))}
