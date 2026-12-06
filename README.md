@@ -50,9 +50,8 @@ If you’d like to contribute or improve this project, feel free to fork the rep
 If you like this project, please star it and share it with your friends!
 
 ## Contact
-If you have any questions or suggestions, feel free to reach out via:
-- **Email:** sathish31102004@gmail.com
-- **LinkedIn:** [@sathishk-dev](https://linkedin.com/in/sathishk-dev)
+If you have any questions or suggestions, reach out via GitHub:
+- **GitHub:** [RohittSharma4](https://github.com/RohittSharma4)
 
 ---
-Made with ❤️ by Sathish Kumar.
+Made with ❤️ by Rohit Sharma.
